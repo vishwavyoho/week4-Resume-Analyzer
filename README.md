@@ -126,3 +126,11 @@ different resume formats, or vocabulary variations.
 The project demonstrates FastAPI development,
 automated testing, skill extraction evaluation,
 error handling, and API documentation.
+
+## Part 4 - Testing and Evaluation
+
+- Added automated pytest tests.
+- Added an 8-resume golden dataset.
+- Implemented precision and recall evaluation.
+- Improved skill extraction using aliases.
+- Added test coverage reporting.
